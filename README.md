@@ -19,3 +19,8 @@ Un seul fichier, sans dépendance : ouvrir `index.html` dans un navigateur.
 ## Avertissement
 
 Le côté primaire d'une alimentation à découpage est relié au secteur et peut rester chargé à plus de 300 V après débranchement. Cette application est uniquement pédagogique.
+
+## En ligne (GitHub Pages)
+
+Le workflow `.github/workflows/pages.yml` publie la page à chaque push sur `main`.
+Adresse : https://redatest.github.io/smps-interactif/
